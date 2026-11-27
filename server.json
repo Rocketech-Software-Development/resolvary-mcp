@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.resolvary/email-finder",
+  "title": "Resolvary",
+  "description": "Find a person's work email from their name and company domain, and verify email addresses.",
+  "version": "1.0.0",
+  "websiteUrl": "https://resolvary.com/mcp/",
+  "icons": [
+    { "src": "https://resolvary.com/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] },
+    { "src": "https://resolvary.com/icon-192.png", "mimeType": "image/png", "sizes": ["192x192"] }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.resolvary.com/mcp",
+      "headers": [
+        {
+          "name": "x-api-key",
+          "description": "Your Resolvary API key. Create it at https://resolvary.com/dashboard/ under Account, API key.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
