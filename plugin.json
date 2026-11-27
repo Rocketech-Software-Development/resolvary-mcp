@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "resolvary",
+  "version": "1.0.0",
+  "description": "Find a person's work email from their name and company domain, and verify email addresses. You pay only for verified emails.",
+  "author": {
+    "name": "Resolvary",
+    "email": "info@rocketech.it",
+    "url": "https://resolvary.com/"
+  },
+  "homepage": "https://resolvary.com/mcp/",
+  "repository": "https://github.com/Rocketech-Software-Development/resolvary-mcp",
+  "keywords": ["email finder", "email verifier", "work email", "sales", "prospecting", "mcp"]
+}
